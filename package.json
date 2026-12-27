@@ -26,5 +26,10 @@
     "typescript": "^5.6.0",
     "moment": "^2.29.4"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "overrides": {
+    "obsidian": {
+      "moment": "2.31.0"
+    }
+  }
 }
